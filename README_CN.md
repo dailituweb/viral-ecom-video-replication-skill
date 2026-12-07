@@ -15,6 +15,14 @@
 
 ---
 
+### 🔗 原始爆款参考视频（Instagram Reel）
+
+> **原片链接**：https://www.instagram.com/reel/Df4tBe-hYF3/
+
+<table><thead><tr><th width="50%">📱 原视频（Instagram 原片）</th><th width="50%">🤖 我们 AI 生成的视频（金毛开车 / 奶爸 / 母女 / 女护士）</th></tr></thead><tbody><tr><td align="center"><img src="./assets/orig_solo.gif" width="250" /><br /><a href="https://www.instagram.com/reel/Df4tBe-hYF3/">🔗 打开 IG 原片</a> · <a href="https://github.com/dailituweb/viral-ecom-video-replication-skill/releases/download/v1.0.0/01_original_source.mp4">▶️ 高清 MP4</a></td><td align="center"><img src="./assets/ai_mom_daughter.gif" width="250" /><br /><b>母女夜驾版</b> · <a href="https://github.com/dailituweb/viral-ecom-video-replication-skill/releases/download/v1.0.0/02_variant_mom_daughter.mp4">▶️ 高清 MP4</a></td></tr><tr><td align="center"><img src="./assets/orig_solo.gif" width="250" /><br /><b>原片对比</b></td><td align="center"><img src="./assets/ai_dad_son.gif" width="250" /><br /><b>胡茬奶爸 + 抱熊儿子版</b> · <a href="https://github.com/dailituweb/viral-ecom-video-replication-skill/releases/download/v1.0.0/04_variant_dad_son.mp4">▶️ 高清 MP4</a></td></tr><tr><td align="center"><img src="./assets/orig_solo.gif" width="250" /><br /><b>原片对比</b></td><td align="center"><img src="./assets/ai_dog_son.gif" width="250" /><br /><b>金毛犬开车 + 熟睡儿子版</b> · <a href="https://github.com/dailituweb/viral-ecom-video-replication-skill/releases/download/v1.0.0/05_variant_golden_retriever.mp4">▶️ 高清 MP4</a></td></tr><tr><td align="center"><img src="./assets/orig_solo.gif" width="250" /><br /><b>原片对比</b></td><td align="center"><img src="./assets/ai_nurse.gif" width="250" /><br /><b>蓝衣夜班女护士版</b> · <a href="https://github.com/dailituweb/viral-ecom-video-replication-skill/releases/download/v1.0.0/03_variant_night_shift_nurse.mp4">▶️ 高清 MP4</a></td></tr></tbody></table>
+
+---
+
 ## 🔥 效果对比一览：同一款产品，1 条原片裂变 4 大高转化爆款
 
 > **不换产品 · 不换 14.70s 爆款转化结构 · 精确到单帧（441 帧 @ 30fps）同帧切镜**  
