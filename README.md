@@ -25,6 +25,18 @@
 
 ## ⚡ Side-by-Side Comparison: Original Video (Left) vs. Our AI Videos (Right)
 
+### Pure 1:1 Solo Character Swap (No Backseat Child, Subtitle-Free)
+
+<div align="center">
+  <img src="./assets/comparison_girl_vs_orig.gif" width="520" alt="Original vs AI Solo Female Driver Swap (No Backseat Child)" />
+  <br />
+  <sub>
+    <b>Left:</b> Original Instagram Reel (with captions) ｜ <b>Right:</b> 1:1 AI Character Swap (solo driver, no backseat passenger, subtitle-free, frame-for-frame synced)
+  </sub>
+</div>
+
+<br />
+
 <table>
   <thead>
     <tr>
