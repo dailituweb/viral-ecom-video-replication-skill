@@ -4,10 +4,13 @@
 
 **把 1 条跑通的 TikTok / Reels 爆款带货视频，1:1 帧级复刻成无限套「新人物 · 新场景 · 新强卡点配乐 · 无字幕」原创爆款矩阵**
 
+[![Follow on X](https://img.shields.io/badge/Follow_@andylucasak-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/andylucasak?s=11)
 [![Agent Skill](https://img.shields.io/badge/Agent_Skill-Antigravity_%7C_Claude_Code-6366F1?style=for-the-badge)](./SKILL.md)
 [![Video Engine](https://img.shields.io/badge/I2V-MiniMax--H3_Turbo_%7C_Google_Flow-10B981?style=for-the-badge)](#-核心架构与工作流)
 [![Beat Sync](https://img.shields.io/badge/Audio-50ms_RMS_Beat--Sync_-F59E0B?style=for-the-badge)](#-五大核心黑科技)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](./LICENSE)
+
+👉 **欢迎关注我的 X 获取更多 AI 爆款视频实操工作流与开源 Agent Skills：** [**@andylucasak**](https://x.com/andylucasak?s=11)
 
 **中文文档** · [English README](./README.md) · [查看完整 SKILL.md](./SKILL.md) · [📥 下载全部高清有声对比视频 (v1.0.0)](https://github.com/dailituweb/viral-ecom-video-replication-skill/releases/tag/v1.0.0)
 

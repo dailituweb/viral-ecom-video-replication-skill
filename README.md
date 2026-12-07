@@ -4,11 +4,14 @@
 
 **Turn 1 Proven TikTok / Instagram Reels Winning Ad into Unlimited 1:1 Frame-Accurate, Subtitle-Free, Copyright-Clean Character & Scene Variants with Millisecond Beat-Sync BGM**
 
+[![Follow on X](https://img.shields.io/badge/Follow_@andylucasak-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/andylucasak?s=11)
 [![Agent Skill](https://img.shields.io/badge/Agent_Skill-Antigravity_%7C_Claude_Code-6366F1?style=for-the-badge)](./SKILL.md)
 [![Instagram Source](https://img.shields.io/badge/Original_Reel-Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/reel/Df4tBe-hYF3/)
 [![Video Engine](https://img.shields.io/badge/I2V-MiniMax--H3_Turbo_%7C_Google_Flow-10B981?style=for-the-badge)](#-architecture--workflow)
 [![Beat Sync](https://img.shields.io/badge/Audio-50ms_RMS_Beat--Sync-F59E0B?style=for-the-badge)](#-5-core-engineering-techniques)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](./LICENSE)
+
+👉 **Follow me on X for more AI video workflows, viral e-commerce case studies & Agent Skills:** [**@andylucasak**](https://x.com/andylucasak?s=11)
 
 **English** · [中文文档](./README_CN.md) · [Read SKILL.md](./SKILL.md) · [📥 Download All Full-Audio HD Videos (v1.0.0)](https://github.com/dailituweb/viral-ecom-video-replication-skill/releases/tag/v1.0.0)
 
